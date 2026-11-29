@@ -5,8 +5,6 @@ const CONFIG = {
   name:      ["ANUJ", "TARADE"],          // two big words in the hero
   logo:      "[ ANUJ_TARADE ]",           // top-left label
   version:   "V. 001",                    // little version stamp
-  tagline:   "“Y’all ain’t stopping me”", // bottom-left of hero
-  intro:     "I’m Anuj, I’m Sinosuicidal",// top-right of hero (hidden on small phones)
   about:     "Web developer and designer. I like building sites that look good and work well.",
   aboutLink: "about.html",
 
