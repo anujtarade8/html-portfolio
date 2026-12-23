@@ -6,7 +6,6 @@ const CONFIG = {
   logo:      "[ ANUJ_TARADE ]",           // top-left label
   version:   "V. 001",                    // little version stamp
   about:     "Web developer and designer. I like building sites that look good and work well.",
-  aboutLink: "about.html",
 
   // Add, remove or reorder items. "img" is optional.
   work: [
@@ -14,7 +13,7 @@ const CONFIG = {
     // { title: "Site Name", type: "SITE", url: "https://example.com", img: "assets/images/thumb.png" },
     { title: "Threads And Stitch", type: "SITE", url: "https://anujtarade8.github.io/embroidery-shirt-website/index.html" },
     { title: "Flower Bouquet", type: "SITE", url: "https://anujtarade8.github.io/ascii-flowerbouquet/" },
-    { title: "About Me",         type: "PAGE", url: "https://anujtarade8.github.io/html-portfolio/public/about.html" },
+    { title: "About Me",         type: "PAGE", url: "https://anujtarade8.github.io/html-portfolio/about.html" },
     { title: "Contact Me At", type: "PAGE", url: "https://anujtarade8.github.io/html-portfolio/public/contact.html" },
   ],
 
