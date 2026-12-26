@@ -37,8 +37,6 @@ $("word1").textContent = CONFIG.name[0];
 $("word2").textContent = CONFIG.name[1];
 $("tagline").textContent = CONFIG.tagline;
 $("intro").textContent = CONFIG.intro;
-$("about").textContent = CONFIG.about;
-$("about-link").href = CONFIG.aboutLink;
 $("count").textContent = "[ " + String(CONFIG.work.length).padStart(2, "0") + " ITEMS ]";
 $("footer").innerHTML = "<span>" + CONFIG.logo + "</span><span>" + CONFIG.version + "</span><span>© " + new Date().getFullYear() + "</span>";
 
