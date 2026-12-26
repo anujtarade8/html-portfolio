@@ -5,23 +5,23 @@ const CONFIG = {
   name:      ["ANUJ", "TARADE"],          // two big words in the hero
   logo:      "[ ANUJ_TARADE ]",           // top-left label
   version:   "V. 001",                    // little version stamp
-  tagline:   "“Y’all ain’t stopping me”", // bottom-left of hero
-  intro:     "I’m Anuj, I’m Sinosuicidal",// top-right of hero (hidden on small phones)
+  about:     "Web developer and designer. I like building sites that look good and work well.",
 
   // Add, remove or reorder items. "img" is optional.
   work: [
     // Add your sites here, one line each. "img" is optional:
     // { title: "Site Name", type: "SITE", url: "https://example.com", img: "assets/images/thumb.png" },
-    { title: "Embroidery Shirt Website", type: "SITE", url: "https://anujtarade8.github.io/embroidery-shirt-website/index.html" },
-    { title: "About Me",         type: "PAGE", url: "about.html" },
-    { title: "Don’t Contact Me", type: "PAGE", url: "contact.html" }
+    { title: "Threads And Stitch", type: "SITE", url: "https://anujtarade8.github.io/embroidery-shirt-website/index.html" },
+    { title: "Flower Bouquet", type: "SITE", url: "https://anujtarade8.github.io/ascii-flowerbouquet/" },
+    { title: "About Me",         type: "PAGE", url: "https://anujtarade8.github.io/html-portfolio/about.html" },
+    { title: "Contact Me At", type: "PAGE", url: "https://anujtarade8.github.io/html-portfolio/public/contact.html" },
   ],
 
   // ASCII face settings
   face: {
     cols: 51, rows: 26,
     edge: "#",          // outline character
-    pupil: "@@",        // pupil (2 chars wide looks best)
+    pupil: "^^",        // pupil (2 chars wide looks best)
     skin: ".",          // sparse texture inside the face
     mouth: "'.______.'",
     square: 5,          // head shape: 2 = oval, 4 = rounded square, 8 = almost a box
